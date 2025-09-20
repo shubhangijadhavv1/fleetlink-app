@@ -1,0 +1,5 @@
+{
+  "name": "FleetLink - Logistics Vehicle Booking",
+  "description": "A web application for managing and booking logistics vehicles. Users can add new vehicles to the fleet, search for available vehicles based on capacity and route, and initiate bookings.",
+  "requestFramePermissions": []
+}
